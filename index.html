@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <!-- Link to external stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-box">
+    <h2>Welcome</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+  </div>
+
+  <script>
+    function login() {
+      const user = document.getElementById('username').value;
+      const pass = document.getElementById('password').value;
+      if(user === "JoashManicum" && pass === "07/10/02") {
+        window.location.href = "main.html";
+      } else {
+        alert("Incorrect login details!");
+      }
+    }
+  </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You</title>
+  <!-- Link to external stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>For My Love</h1>
+
+  <div class="letter">
+    <p>
+      My dearest,  
+      This is a space just for us. Every picture here holds a memory, every word carries my heart, and this song will always remind me of you.  
+      I love you endlessly.
+    </p>
+  </div>
+
+  <div class="gallery">
+    <img src="photo01.jpg" alt="Our photo 1">
+    <img src="photo02.jpg" alt="Our photo 2">
+    <img src="photo03.jpg" alt="Our photo 3">
+  </div>
+
+  <audio controls>
+    <source src="song.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</body>
+</html>
+
